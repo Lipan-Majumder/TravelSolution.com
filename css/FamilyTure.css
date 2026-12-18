@@ -1,0 +1,63 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.top-header{
+    height: 130px;
+    box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;
+}
+
+
+.top-header-menu nav ul li a{
+    line-height: 110px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #000!important;
+    padding: 10px 40px!important;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.top-header-menu nav a{
+    color: #000!important;
+    padding: 0px 10px!important;
+}
+
+.dropdown-menu{
+    border-radius: 20px;
+    margin-top: -30px !important;
+}
+
+.dropdown-menu .dropdown-item{
+        line-height: 20px;
+
+}
+
+.bg-area{
+    height: 500px;
+    background-image: url('../pic/FamilyPic.png');
+    border-radius: 20px;
+    padding-top: 5px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.bg-area h2{
+    padding-top: 100px;
+}
+
+
+.picture{
+    height: 300px;
+}
+
+.text{
+    height: 300px;
+}
+
+.bg-area1{
+    height: 420px;
+    background-image: url('../img/Travelbackground.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
